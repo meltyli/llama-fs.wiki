@@ -1,7 +1,8 @@
 # Welcome to the wiki for melty's fork of llama-fs!
 
 ## Creating the virtual environment
-`cd {directory for the cloned repository}
+`cd {directory for the cloned repository}`
+
 `python3 -m venv llamafs`
 
 ## Setup
