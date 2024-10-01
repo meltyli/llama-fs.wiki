@@ -34,9 +34,19 @@ ollama serve
 ```
 
 ## Start the Node app in yet **another terminal window**
+1) Change directory
+
 ```
 cd electron-react-app
 ```
+
+2) Install the app
+
+```
+npm install
+```
+
+3) Start the app
 
 ```
 npm start --trace-warnings
